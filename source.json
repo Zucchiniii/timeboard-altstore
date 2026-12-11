@@ -17,6 +17,15 @@
       "category": "education",
       "versions": [
         {
+          "version": "2.4",
+          "buildVersion": "18",
+          "date": "2026-12-11",
+          "localizedDescription": "## Timeboard 2.4\n\n- Ett tryck på en widget öppnar appen på rätt flik i stället för en detaljvy: schemawidgetar och Live Activity på Idag, deadlines på Uppgifter och material på Kurser.",
+          "downloadURL": "https://github.com/Zucchiniii/timeboard-altstore/releases/download/v2.4/Timeboard-2.4.ipa",
+          "size": 6919357,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.3",
           "buildVersion": "17",
           "date": "2026-12-10",
@@ -126,12 +135,12 @@
           "NSFaceIDUsageDescription": "Timeboard använder Face ID för att låsa upp dina sparade skollösenord när du loggas in på Blackboard eller KronoX."
         }
       },
-      "version": "2.3",
-      "buildVersion": "17",
-      "versionDate": "2026-12-10",
-      "versionDescription": "## Timeboard 2.3\n\n**Boka grupprum**\n- Kartknapp vid varje grupprum och på dina bokningar: rummet visas på MazeMap (för skolor som finns där).\n- Rummen visar hur många platser de har, och skolans anteckning när den finns (t.ex. \"Nötfritt grupprum\").\n- Notis när en bokning ska bekräftas, så att rummet inte släpps. Tryck på notisen för att komma till bokningen.\n\n**Rättat**\n- Att dra för att uppdatera kunde ge felet \"avbruten\" i stället för att hämta schemat.",
-      "downloadURL": "https://github.com/Zucchiniii/timeboard-altstore/releases/download/v2.3/Timeboard-2.3.ipa",
-      "size": 6920801,
+      "version": "2.4",
+      "buildVersion": "18",
+      "versionDate": "2026-12-11",
+      "versionDescription": "## Timeboard 2.4\n\n- Ett tryck på en widget öppnar appen på rätt flik i stället för en detaljvy: schemawidgetar och Live Activity på Idag, deadlines på Uppgifter och material på Kurser.",
+      "downloadURL": "https://github.com/Zucchiniii/timeboard-altstore/releases/download/v2.4/Timeboard-2.4.ipa",
+      "size": 6919357,
       "minOSVersion": "26.0"
     }
   ],
